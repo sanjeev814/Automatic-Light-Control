@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="38" text-anchor="middle" font-size="25" font-family="Arial" font-weight="bold" fill="#172554">Automatic Light Control System</text>
+  <rect x="55" y="115" width="260" height="300" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="185" y="155" text-anchor="middle" font-size="23" font-family="Arial" font-weight="bold" fill="#1e3a8a">Arduino UNO</text>
+  <text x="285" y="210" text-anchor="end" font-size="17" font-family="Arial" fill="#111827">5V</text>
+  <text x="285" y="270" text-anchor="end" font-size="17" font-family="Arial" fill="#111827">A0</text>
+  <text x="285" y="350" text-anchor="end" font-size="17" font-family="Arial" fill="#111827">D9</text>
+  <text x="285" y="390" text-anchor="end" font-size="17" font-family="Arial" fill="#111827">GND</text>
+  <circle cx="295" cy="205" r="5" fill="#2563eb"/>
+  <circle cx="295" cy="265" r="5" fill="#2563eb"/>
+  <circle cx="295" cy="345" r="5" fill="#2563eb"/>
+  <circle cx="295" cy="385" r="5" fill="#2563eb"/>
+  <path d="M295 205 H390 V120 H510" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <text x="420" y="105" font-size="16" font-family="Arial" fill="#dc2626">5V</text>
+  <path d="M295 265 H450" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="450" cy="265" r="6" fill="#2563eb"/>
+  <path d="M450 265 H510" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <text x="470" y="248" font-size="16" font-family="Arial" fill="#2563eb">A0</text>
+  <rect x="510" y="105" width="130" height="35" rx="5" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+  <text x="575" y="128" text-anchor="middle" font-size="16" font-family="Arial" fill="#78350f">LDR Sensor</text>
+  <path d="M575 140 V265" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <path d="M450 265 V315" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <rect x="410" y="315" width="80" height="32" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <text x="450" y="337" text-anchor="middle" font-size="15" font-family="Arial" fill="#78350f">10kΩ</text>
+  <path d="M450 347 V410 H575" fill="none" stroke="#111827" stroke-width="4"/>
+  <text x="585" y="415" font-size="16" font-family="Arial" fill="#111827">GND</text>
+  <path d="M295 345 H390 V455 H700 V300" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <text x="400" y="445" font-size="16" font-family="Arial" fill="#15803d">D9</text>
+  <rect x="665" y="245" width="70" height="32" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <text x="700" y="267" text-anchor="middle" font-size="15" font-family="Arial" fill="#78350f">220Ω</text>
+  <path d="M700 277 V300" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <path d="M700 300 V325" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <path d="M680 325 L720 325 L700 365 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="3"/>
+  <path d="M700 365 V410 H780" fill="none" stroke="#111827" stroke-width="4"/>
+  <text x="740" y="300" font-size="17" font-family="Arial" fill="#111827">LED</text>
+  <text x="790" y="415" font-size="16" font-family="Arial" fill="#111827">GND</text>
+  <text x="450" y="490" text-anchor="middle" font-size="15" font-family="Arial" fill="#475569">LDR to A0 | LED to D9 | Common GND</text>
+</svg>
