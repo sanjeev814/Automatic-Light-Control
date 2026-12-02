@@ -27,7 +27,7 @@ Otherwise, the LED turns OFF.
 
 ## Project Files
 - automatic_light.ino - Arduino source code
-- wiring_diagram.png - Circuit diagram
+- wiring_diagram.svg - Circuit diagram
 
 ## Conclusion
 This project demonstrates automatic light control using an LDR sensor and Arduino.
